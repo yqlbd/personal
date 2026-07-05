@@ -1,0 +1,56 @@
+:root {
+	--paper: #f1f0eb;
+	--ink: #171715;
+	--muted: #686762;
+	--faint: #96958e;
+	--line: #d3d1c9;
+	--accent: #e44c2a;
+	--sans: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	--mono: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+	font-family: var(--sans);
+	color: var(--ink);
+	background: var(--paper);
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: 0;
+	background:
+		linear-gradient(to right, transparent calc(100% - 1px), rgba(23, 23, 21, 0.035) 1px)
+			0 0 / 4rem 100%,
+		var(--paper);
+}
+
+a {
+	color: inherit;
+}
+
+a:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 5px;
+}
+
+::selection {
+	color: var(--paper);
+	background: var(--ink);
+}
+
+.page-shell {
+	width: min(100% - 3rem, 1240px);
+	margin-inline: auto;
+}
+
+@media (max-width: 680px) {
+	.page-shell {
+		width: min(100% - 2rem, 1240px);
+	}
+}

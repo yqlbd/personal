@@ -1,43 +1,43 @@
-# Astro Starter Kit: Minimal
+# zhaoyiqing.com
 
-```sh
-pnpm create astro@latest -- --template minimal
+Personal static site for Zhao Yiqing, built with Astro. It ships as plain HTML and
+CSS with no client-side JavaScript.
+
+## Commands
+
+| Command | Action |
+| --- | --- |
+| `pnpm install` | Install dependencies |
+| `pnpm dev` | Start the local server at `http://localhost:4321` |
+| `pnpm build` | Build the production site into `dist/` |
+| `pnpm preview` | Preview the production build locally |
+
+## Add a note
+
+Create a Markdown file in `src/content/blog`, for example
+`src/content/blog/my-first-note.md`:
+
+```md
+---
+title: My first note
+description: A short summary shown on the notes index.
+published: 2026-07-05
+draft: false
+---
+
+Write the note here.
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+The note will appear at `/notes/my-first-note/` after the next build. Set
+`draft: true` to keep it out of the generated site.
 
-## 🚀 Project Structure
+## Cloudflare Pages
 
-Inside of your Astro project, you'll see the following folders and files:
+- Production branch: `main`
+- Build command: `pnpm build`
+- Build output directory: `dist`
+- Root directory: `/` (repository root)
+- Node version: `22` or newer
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+After connecting the GitHub repository in Cloudflare, add
+`www.zhaoyiqing.com` under **Workers & Pages → project → Custom domains**.

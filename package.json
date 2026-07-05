@@ -1,7 +1,9 @@
 {
-  "name": "personal",
+  "name": "zhaoyiqing-com",
   "type": "module",
   "version": "0.0.1",
+  "private": true,
+  "packageManager": "pnpm@11.10.0",
   "engines": {
     "node": ">=22.12.0"
   },
